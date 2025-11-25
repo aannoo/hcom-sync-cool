@@ -1,0 +1,7 @@
+name = "hcom-sync-cool"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "KV"
+# id omitted = auto-created on first deploy
